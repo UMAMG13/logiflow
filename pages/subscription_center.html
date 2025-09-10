@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subscription Center - LogiFlow | Business Growth Plans & Pricing</title>
+    <meta name="description" content="Choose the perfect LogiFlow subscription plan for your business. Starter, Growth, and Enterprise tiers with ROI calculators, flexible billing, and partnership benefits." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Flogiflow9440back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-card sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 32L32 8M8 8L32 32M20 4V36M4 20H36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span class="ml-3 text-2xl font-bold text-gradient">LogiFlow</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="multi_role_landing_page.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="vehicle_marketplace.html" class="text-text-secondary hover:text-primary transition-colors">Vehicles</a>
+                    <a href="subscription_center.html" class="text-primary font-semibold">Pricing</a>
+                    <a href="real_time_tracking_hub.html" class="text-text-secondary hover:text-primary transition-colors">Track</a>
+                    <a href="dashboard_portal.html" class="btn-primary">Get Started</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+        <div class="absolute inset-0 bg-white/60"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-6xl font-bold text-text-primary mb-6">
+                    Scale Your Business with <span class="text-gradient">Smart Logistics</span>
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    Choose a subscription plan that grows with your business. From small retailers to large distributors, we have the perfect partnership solution for your logistics needs.
+                </p>
+                
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-card">
+                        <div class="text-3xl font-bold text-primary mb-2">35%</div>
+                        <div class="text-text-secondary">Average Cost Savings</div>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-card">
+                        <div class="text-3xl font-bold text-secondary mb-2">99.2%</div>
+                        <div class="text-text-secondary">Delivery Success Rate</div>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-card">
+                        <div class="text-3xl font-bold text-accent mb-2">24/7</div>
+                        <div class="text-text-secondary">Dedicated Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Plan Calculator -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Find Your Perfect Plan</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Use our intelligent calculator to discover which subscription tier maximizes your ROI and supports your growth goals.
+                </p>
+            </div>
+
+            <div class="bg-surface rounded-3xl p-8 mb-16">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Calculator Form -->
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-text-primary mb-6">Business Details</h3>
+                        
+                        <div>
+                            <label class="form-label">Monthly Deliveries</label>
+                            <input type="range" id="deliveries" min="10" max="1000" value="100" class="w-full h-2 bg-border rounded-lg appearance-none cursor-pointer" />
+                            <div class="flex justify-between text-sm text-text-secondary mt-2">
+                                <span>10</span>
+                                <span id="deliveries-value" class="font-semibold text-primary">100</span>
+                                <span>1000+</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Average Package Value</label>
+                            <select class="form-input">
+                                <option value="500">₹500 - ₹2,000</option>
+                                <option value="2000">₹2,000 - ₹10,000</option>
+                                <option value="10000">₹10,000 - ₹50,000</option>
+                                <option value="50000">₹50,000+</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Business Type</label>
+                            <select class="form-input">
+                                <option>Small Retailer</option>
+                                <option>Growing Business</option>
+                                <option>Wholesaler</option>
+                                <option>Large Distributor</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Growth Target</label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <label class="flex items-center">
+                                    <input type="radio" name="growth" value="stable" class="mr-2" />
+                                    <span>Stable Operations</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="growth" value="moderate" class="mr-2" checked />
+                                    <span>Moderate Growth</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="growth" value="aggressive" class="mr-2" />
+                                    <span>Aggressive Expansion</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="growth" value="enterprise" class="mr-2" />
+                                    <span>Enterprise Scale</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommendation Results -->
+                    <div class="bg-white rounded-2xl p-8 shadow-card">
+                        <h3 class="text-2xl font-bold text-text-primary mb-6">Recommended Plan</h3>
+                        
+                        <div class="bg-gradient-to-r from-secondary-50 to-primary-50 rounded-xl p-6 mb-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 class="text-xl font-bold text-text-primary">Growth Plan</h4>
+                                <div class="status-success">Best Match</div>
+                            </div>
+                            <div class="text-3xl font-bold text-gradient mb-2">₹2,999/month</div>
+                            <div class="text-text-secondary">Perfect for expanding businesses</div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Estimated Monthly Savings</span>
+                                <span class="font-bold text-secondary">₹8,500</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">ROI Timeline</span>
+                                <span class="font-bold text-primary">2.8 months</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-text-secondary">Annual Savings</span>
+                                <span class="font-bold text-accent">₹1,02,000</span>
+                            </div>
+                        </div>
+
+                        <button class="btn-primary w-full mt-6">Start Free Trial</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Choose Your Growth Partner</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Each plan is designed to scale with your business, offering the tools and support you need at every stage of growth.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Starter Plan -->
+                <div class="card relative">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-text-primary mb-2">Starter</h3>
+                        <p class="text-text-secondary mb-6">Perfect for small retailers and new businesses</p>
+                        <div class="text-4xl font-bold text-text-primary mb-2">₹999</div>
+                        <div class="text-text-secondary">per month</div>
+                        <div class="text-sm text-secondary mt-2">Up to 50 deliveries/month</div>
+                    </div>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Real-time tracking</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Basic route optimization</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Email support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Monthly reports</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>15% volume discount</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-success-50 rounded-lg p-4 mb-6">
+                        <div class="text-sm font-semibold text-success mb-1">Estimated Savings</div>
+                        <div class="text-lg font-bold text-success">₹3,500/month</div>
+                    </div>
+
+                    <button class="btn-outline w-full">Start Free Trial</button>
+                </div>
+
+                <!-- Growth Plan (Popular) -->
+                <div class="card relative border-2 border-primary">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold">Most Popular</div>
+                    </div>
+                    
+                    <div class="text-center mb-8 pt-4">
+                        <h3 class="text-2xl font-bold text-text-primary mb-2">Growth</h3>
+                        <p class="text-text-secondary mb-6">Ideal for expanding businesses and wholesalers</p>
+                        <div class="text-4xl font-bold text-primary mb-2">₹2,999</div>
+                        <div class="text-text-secondary">per month</div>
+                        <div class="text-sm text-secondary mt-2">Up to 200 deliveries/month</div>
+                    </div>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="font-semibold">Everything in Starter, plus:</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Priority booking</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Advanced route optimization</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Phone & chat support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Weekly analytics</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>25% volume discount</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>API access (Basic)</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-primary-50 rounded-lg p-4 mb-6">
+                        <div class="text-sm font-semibold text-primary mb-1">Estimated Savings</div>
+                        <div class="text-lg font-bold text-primary">₹8,500/month</div>
+                    </div>
+
+                    <button class="btn-primary w-full">Start Free Trial</button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="card relative">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-text-primary mb-2">Enterprise</h3>
+                        <p class="text-text-secondary mb-6">For large distributors and high-volume businesses</p>
+                        <div class="text-4xl font-bold text-text-primary mb-2">₹9,999</div>
+                        <div class="text-text-secondary">per month</div>
+                        <div class="text-sm text-secondary mt-2">Unlimited deliveries</div>
+                    </div>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span class="font-semibold">Everything in Growth, plus:</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Dedicated account manager</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Custom integrations</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>White-label options</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Real-time analytics</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>35% volume discount</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-secondary mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Full API access</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-accent-50 rounded-lg p-4 mb-6">
+                        <div class="text-sm font-semibold text-accent mb-1">Estimated Savings</div>
+                        <div class="text-lg font-bold text-accent">₹25,000+/month</div>
+                    </div>
+
+                    <button class="btn-outline w-full">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Real Growth Stories</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See how local businesses have transformed their operations and achieved remarkable growth with LogiFlow partnerships.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Success Story 1 -->
+                <div class="card">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Rajesh Kumar, Electronics Store Owner" class="w-16 h-16 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div>
+                            <h3 class="text-lg font-bold text-text-primary">Rajesh Kumar</h3>
+                            <p class="text-text-secondary">Electronics Store Owner</p>
+                            <div class="text-sm text-secondary">Growth Plan Customer</div>
+                        </div>
+                    </div>
+
+                    <blockquote class="text-text-secondary mb-6 italic">
+                        "LogiFlow transformed our delivery operations completely. We went from struggling with unreliable couriers to having a seamless logistics partner that grows with us."
+                    </blockquote>
+
+                    <div class="grid grid-cols-2 gap-6 mb-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-secondary mb-1">42%</div>
+                            <div class="text-sm text-text-secondary">Cost Reduction</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary mb-1">3.2x</div>
+                            <div class="text-sm text-text-secondary">Delivery Volume</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">₹2.4L</div>
+                            <div class="text-sm text-text-secondary">Monthly Savings</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-success mb-1">99.8%</div>
+                            <div class="text-sm text-text-secondary">Success Rate</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-surface rounded-lg p-4">
+                        <div class="text-sm font-semibold text-text-primary mb-2">Key Improvements:</div>
+                        <ul class="text-sm text-text-secondary space-y-1">
+                            <li>• Reduced delivery time from 2 days to same-day</li>
+                            <li>• Expanded service area by 60%</li>
+                            <li>• Improved customer satisfaction to 4.9/5</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Success Story 2 -->
+                <div class="card">
+                    <div class="flex items-center mb-6">
+                        <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Priya Sharma, Wholesale Distributor" class="w-16 h-16 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div>
+                            <h3 class="text-lg font-bold text-text-primary">Priya Sharma</h3>
+                            <p class="text-text-secondary">Wholesale Distributor</p>
+                            <div class="text-sm text-accent">Enterprise Plan Customer</div>
+                        </div>
+                    </div>
+
+                    <blockquote class="text-text-secondary mb-6 italic">
+                        "The Enterprise plan's route optimization and dedicated support helped us scale from 200 to 800 deliveries per day while maintaining quality."
+                    </blockquote>
+
+                    <div class="grid grid-cols-2 gap-6 mb-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-secondary mb-1">4x</div>
+                            <div class="text-sm text-text-secondary">Business Growth</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary mb-1">38%</div>
+                            <div class="text-sm text-text-secondary">Efficiency Gain</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-accent mb-1">₹8.5L</div>
+                            <div class="text-sm text-text-secondary">Annual Savings</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-success mb-1">15min</div>
+                            <div class="text-sm text-text-secondary">Avg Delivery</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-surface rounded-lg p-4">
+                        <div class="text-sm font-semibold text-text-primary mb-2">Key Achievements:</div>
+                        <ul class="text-sm text-text-secondary space-y-1">
+                            <li>• Automated 80% of booking processes</li>
+                            <li>• Integrated with existing ERP system</li>
+                            <li>• Reduced operational overhead by 45%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upgrade Path Visualization -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Your Growth Journey</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    See how LogiFlow scales with your business, providing seamless upgrades and grandfathered pricing protection as you grow.
+                </p>
+            </div>
+
+            <div class="relative">
+                <!-- Growth Path Line -->
+                <div class="absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-primary via-secondary to-accent transform -translate-y-1/2 hidden lg:block"></div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Stage 1: Starting Out -->
+                    <div class="relative">
+                        <div class="bg-white rounded-2xl p-8 shadow-card relative z-10">
+                            <div class="w-16 h-16 bg-primary-50 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-text-primary text-center mb-4">Starting Out</h3>
+                            <div class="text-center mb-6">
+                                <div class="text-2xl font-bold text-primary mb-2">Starter Plan</div>
+                                <div class="text-text-secondary">10-50 deliveries/month</div>
+                            </div>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li>• Basic tracking & optimization</li>
+                                <li>• Email support</li>
+                                <li>• Monthly reporting</li>
+                                <li>• 15% volume discount</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Stage 2: Scaling Up -->
+                    <div class="relative">
+                        <div class="bg-white rounded-2xl p-8 shadow-card relative z-10 border-2 border-secondary">
+                            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                                <div class="bg-secondary text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</div>
+                            </div>
+                            <div class="w-16 h-16 bg-secondary-50 rounded-2xl flex items-center justify-center mx-auto mb-6 mt-4">
+                                <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-text-primary text-center mb-4">Scaling Up</h3>
+                            <div class="text-center mb-6">
+                                <div class="text-2xl font-bold text-secondary mb-2">Growth Plan</div>
+                                <div class="text-text-secondary">50-200 deliveries/month</div>
+                            </div>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li>• Priority booking</li>
+                                <li>• Advanced optimization</li>
+                                <li>• Phone & chat support</li>
+                                <li>• 25% volume discount</li>
+                                <li>• Basic API access</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Stage 3: Enterprise Scale -->
+                    <div class="relative">
+                        <div class="bg-white rounded-2xl p-8 shadow-card relative z-10">
+                            <div class="w-16 h-16 bg-accent-50 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-text-primary text-center mb-4">Enterprise Scale</h3>
+                            <div class="text-center mb-6">
+                                <div class="text-2xl font-bold text-accent mb-2">Enterprise Plan</div>
+                                <div class="text-text-secondary">200+ deliveries/month</div>
+                            </div>
+                            <ul class="space-y-2 text-sm text-text-secondary">
+                                <li>• Dedicated account manager</li>
+                                <li>• Custom integrations</li>
+                                <li>• White-label options</li>
+                                <li>• 35% volume discount</li>
+                                <li>• Full API access</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upgrade Benefits -->
+                <div class="mt-16 bg-white rounded-3xl p-8 shadow-card">
+                    <h3 class="text-2xl font-bold text-text-primary text-center mb-8">Seamless Upgrade Benefits</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                </svg>
+                            </div>
+                            <h4 class="font-semibold text-text-primary mb-2">Grandfathered Pricing</h4>
+                            <p class="text-sm text-text-secondary">Lock in your current rates even when upgrading plans</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-secondary-50 rounded-xl flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                            <h4 class="font-semibold text-text-primary mb-2">Zero Downtime</h4>
+                            <p class="text-sm text-text-secondary">Instant access to new features without service interruption</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-accent-50 rounded-xl flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 100 19.5 9.75 9.75 0 000-19.5z"/>
+                                </svg>
+                            </div>
+                            <h4 class="font-semibold text-text-primary mb-2">Dedicated Migration</h4>
+                            <p class="text-sm text-text-secondary">Personal support team to ensure smooth transitions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flexible Billing Options -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Flexible Billing That Works For You</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    We understand that business needs vary. Choose from multiple billing options designed to accommodate seasonal fluctuations and growth patterns.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Billing Options -->
+                <div class="space-y-8">
+                    <div class="card">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-text-primary mb-2">Monthly Billing</h3>
+                                <p class="text-text-secondary mb-4">Standard monthly payments with no long-term commitment. Perfect for testing and seasonal businesses.</p>
+                                <div class="flex items-center">
+                                    <span class="text-sm text-secondary font-semibold">✓ No setup fees</span>
+                                    <span class="mx-2 text-text-muted">•</span>
+                                    <span class="text-sm text-secondary font-semibold">✓ Cancel anytime</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-secondary-50 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-text-primary mb-2">Annual Billing</h3>
+                                <p class="text-text-secondary mb-4">Save 20% with annual payments. Ideal for established businesses with predictable logistics needs.</p>
+                                <div class="flex items-center">
+                                    <span class="text-sm text-secondary font-semibold">✓ 20% discount</span>
+                                    <span class="mx-2 text-text-muted">•</span>
+                                    <span class="text-sm text-secondary font-semibold">✓ Priority support</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-accent-50 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-text-primary mb-2">Usage-Based Overages</h3>
+                                <p class="text-text-secondary mb-4">Exceed your plan limits without penalties. Pay only for additional deliveries at discounted rates.</p>
+                                <div class="flex items-center">
+                                    <span class="text-sm text-accent font-semibold">✓ No overage penalties</span>
+                                    <span class="mx-2 text-text-muted">•</span>
+                                    <span class="text-sm text-accent font-semibold">✓ Automatic scaling</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seasonal Business Support -->
+                <div class="bg-surface rounded-3xl p-8">
+                    <h3 class="text-2xl font-bold text-text-primary mb-6">Seasonal Business Support</h3>
+                    <p class="text-text-secondary mb-8">
+                        We understand that many businesses have seasonal fluctuations. Our flexible options ensure you only pay for what you need.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-primary-50 rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Pause & Resume</h4>
+                                <p class="text-sm text-text-secondary">Pause your subscription during off-seasons without losing your plan benefits</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-secondary-50 rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Seasonal Scaling</h4>
+                                <p class="text-sm text-text-secondary">Temporarily upgrade during peak seasons with automatic downgrades</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-accent-50 rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Festival Packages</h4>
+                                <p class="text-sm text-text-secondary">Special rates and priority support during major shopping seasons</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-white rounded-2xl">
+                        <h4 class="font-semibold text-text-primary mb-4">Example: Festival Season</h4>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div>
+                                <span class="text-text-secondary">Regular Monthly Volume:</span>
+                                <div class="font-semibold text-text-primary">100 deliveries</div>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">Festival Season Volume:</span>
+                                <div class="font-semibold text-secondary">400 deliveries</div>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">Additional Cost:</span>
+                                <div class="font-semibold text-accent">Only ₹1,200 extra</div>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">Savings vs Pay-per-use:</span>
+                                <div class="font-semibold text-primary">₹3,800 saved</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Frequently Asked Questions</h2>
+                <p class="text-xl text-text-secondary">
+                    Get answers to common questions about our subscription plans and billing.
+                </p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">Can I change my plan anytime?</h3>
+                    <p class="text-text-secondary">Yes, you can upgrade or downgrade your plan at any time. Upgrades take effect immediately, while downgrades take effect at your next billing cycle. You'll never lose access to features you've already paid for.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">What happens if I exceed my plan limits?</h3>
+                    <p class="text-text-secondary">No worries! We automatically handle overages at discounted rates. You'll receive notifications when approaching your limits and can choose to upgrade your plan or continue with usage-based billing for the excess deliveries.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">Is there a free trial available?</h3>
+                    <p class="text-text-secondary">Yes! All plans come with a 14-day free trial with full access to features. No credit card required to start. You can test our platform with up to 20 deliveries during the trial period.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">How does grandfathered pricing work?</h3>
+                    <p class="text-text-secondary">When you upgrade your plan, you keep your original pricing structure for the base features. This means early customers maintain their advantageous rates even as they scale their operations with us.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">Can I pause my subscription for seasonal businesses?</h3>
+                    <p class="text-text-secondary">Absolutely! We understand seasonal business needs. You can pause your subscription for up to 3 months per year without losing your plan benefits or pricing. Perfect for businesses with off-seasons.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Ready to Transform Your Logistics?
+            </h2>
+            <p class="text-xl text-white/90 mb-12 max-w-2xl mx-auto">
+                Start your free trial today and discover how LogiFlow can become your trusted growth partner. No credit card required.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="dashboard_portal.html" class="bg-white text-primary px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors shadow-modal">
+                    Start Free Trial
+                </a>
+                <a href="booking_interface.html" class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-primary transition-colors">
+                    Book a Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 32L32 8M8 8L32 32M20 4V36M4 20H36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        <span class="ml-3 text-2xl font-bold">LogiFlow</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Revolutionizing intracity logistics through intelligent matching of customers, transporters, and delivery agents with real-time tracking and dynamic pricing.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="multi_role_landing_page.html" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="vehicle_marketplace.html" class="text-gray-300 hover:text-white transition-colors">Vehicles</a></li>
+                        <li><a href="subscription_center.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="real_time_tracking_hub.html" class="text-gray-300 hover:text-white transition-colors">Track Order</a></li>
+                        <li><a href="dashboard_portal.html" class="text-gray-300 hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Support</h3>
+                    <ul class="space-y-3">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Safety</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-300 text-sm">
+                    © 2025 LogiFlow. All Rights Reserved.
+                </p>
+                <div class="flex items-center space-x-6 mt-4 md:mt-0">
+                    <span class="text-gray-300 text-sm">Made in India 🇮🇳</span>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
+                        <span class="text-gray-300 text-sm">System Status: All Good</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 hidden">
+        <div class="fixed inset-0 bg-black/50 backdrop-blur-sm"></div>
+        <div class="fixed top-0 right-0 h-full w-80 bg-white shadow-modal transform translate-x-full transition-transform duration-300">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <span class="text-2xl font-bold text-gradient">LogiFlow</span>
+                    <button class="p-2 rounded-lg hover:bg-surface transition-colors">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <nav class="space-y-4">
+                    <a href="multi_role_landing_page.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="vehicle_marketplace.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Vehicles</a>
+                    <a href="subscription_center.html" class="block text-lg font-semibold text-primary">Pricing</a>
+                    <a href="real_time_tracking_hub.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Track</a>
+                    <a href="dashboard_portal.html" class="block btn-primary text-center mt-8">Get Started</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactive Elements -->
+    <script>
+        // Delivery slider functionality
+        const deliveriesSlider = document.getElementById('deliveries');
+        const deliveriesValue = document.getElementById('deliveries-value');
+        
+        deliveriesSlider.addEventListener('input', function() {
+            deliveriesValue.textContent = this.value;
+        });
+    </script>
+</body>
+</html>

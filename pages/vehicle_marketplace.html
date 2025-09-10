@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Marketplace - LogiFlow | Complete Fleet Solutions</title>
+    <meta name="description" content="Explore LogiFlow's comprehensive vehicle fleet. From two-wheelers to large trucks, find the perfect vehicle for your delivery needs with real-time availability and transparent pricing." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Flogiflow9440back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-card sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 32L32 8M8 8L32 32M20 4V36M4 20H36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span class="ml-3 text-2xl font-bold text-gradient">LogiFlow</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="multi_role_landing_page.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="vehicle_marketplace.html" class="text-primary font-semibold">Vehicles</a>
+                    <a href="subscription_center.html" class="text-text-secondary hover:text-primary transition-colors">Pricing</a>
+                    <a href="real_time_tracking_hub.html" class="text-text-secondary hover:text-primary transition-colors">Track</a>
+                    <a href="dashboard_portal.html" class="btn-primary">Get Started</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 py-20">
+        <div class="absolute inset-0 bg-white/60"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-5xl md:text-6xl font-bold text-text-primary mb-6">
+                    Complete <span class="text-gradient">Fleet Solutions</span>
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    From urgent documents to wholesale distribution, discover our diverse fleet of verified vehicles with professional drivers ready to serve your business needs.
+                </p>
+                
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-4 shadow-card">
+                        <div class="text-2xl font-bold text-primary mb-1">1,234</div>
+                        <div class="text-sm text-text-secondary">Active Vehicles</div>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-4 shadow-card">
+                        <div class="text-2xl font-bold text-secondary mb-1">847</div>
+                        <div class="text-sm text-text-secondary">Available Now</div>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-4 shadow-card">
+                        <div class="text-2xl font-bold text-accent mb-1">15</div>
+                        <div class="text-sm text-text-secondary">Vehicle Types</div>
+                    </div>
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-4 shadow-card">
+                        <div class="text-2xl font-bold text-text-primary mb-1">99.2%</div>
+                        <div class="text-sm text-text-secondary">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter and Search Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-surface rounded-2xl p-6 mb-12">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <!-- Vehicle Type Filter -->
+                    <div>
+                        <label class="form-label">Vehicle Type</label>
+                        <select class="form-input">
+                            <option>All Vehicles</option>
+                            <option>Two Wheeler</option>
+                            <option>Three Wheeler</option>
+                            <option>Small Truck</option>
+                            <option>Large Truck</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Capacity Filter -->
+                    <div>
+                        <label class="form-label">Load Capacity</label>
+                        <select class="form-input">
+                            <option>Any Capacity</option>
+                            <option>Up to 50kg</option>
+                            <option>50kg - 200kg</option>
+                            <option>200kg - 1000kg</option>
+                            <option>1000kg+</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Location Filter -->
+                    <div>
+                        <label class="form-label">Service Area</label>
+                        <select class="form-input">
+                            <option>All Areas</option>
+                            <option>North Zone</option>
+                            <option>South Zone</option>
+                            <option>East Zone</option>
+                            <option>West Zone</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Search Button -->
+                    <div class="flex items-end">
+                        <button class="btn-primary w-full flex items-center justify-center">
+                            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                            Search Vehicles
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Reset Filter -->
+                <div class="mt-4 text-center">
+                    <button class="text-text-secondary hover:text-primary transition-colors text-sm">
+                        Reset All Filters
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicle Categories -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Our Vehicle Fleet</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Professional drivers, verified vehicles, and comprehensive insurance coverage across all categories.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Two Wheeler -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Professional delivery bike with LogiFlow branding" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            247 Available
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Two Wheeler</h3>
+                    <p class="text-text-secondary mb-4">Perfect for urgent documents, small packages, and quick deliveries across the city.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 20kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Average Speed</span>
+                            <span class="font-semibold">25-35 km/h</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹49/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-secondary">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.8 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary w-full group-hover:bg-primary-700">Book Now</button>
+                </div>
+
+                <!-- Three Wheeler -->
+                <div class="card group hover:shadow-secondary cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Auto rickshaw for medium deliveries" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.unsplash.com/photo-1571068316344-75bc76f77890?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            156 Available
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Three Wheeler</h3>
+                    <p class="text-text-secondary mb-4">Ideal for medium-sized packages, retail deliveries, and local distribution needs.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 200kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Average Speed</span>
+                            <span class="font-semibold">20-30 km/h</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹89/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-secondary">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.7 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-secondary w-full group-hover:bg-secondary-700">Book Now</button>
+                </div>
+
+                <!-- Small Truck -->
+                <div class="card group hover:shadow-accent cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Small delivery truck for business logistics" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                            89 Available
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Small Truck</h3>
+                    <p class="text-text-secondary mb-4">Perfect for business deliveries, furniture, and medium-volume cargo transportation.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 1000kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Average Speed</span>
+                            <span class="font-semibold">30-45 km/h</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹149/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-accent rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-accent">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.9 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-outline border-accent text-accent hover:bg-accent w-full">Book Now</button>
+                </div>
+
+                <!-- Large Truck -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Large truck for wholesale distribution" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.pixabay.com/photo/2016/11/29/05/07/truck-1867726_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            34 Available
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Large Truck</h3>
+                    <p class="text-text-secondary mb-4">Heavy-duty solution for wholesale distribution, bulk cargo, and industrial deliveries.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 5000kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Average Speed</span>
+                            <span class="font-semibold">40-60 km/h</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹299/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-primary rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-primary">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.8 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary w-full group-hover:bg-primary-700">Book Now</button>
+                </div>
+
+                <!-- Refrigerated Vehicle -->
+                <div class="card group hover:shadow-secondary cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.pixabay.com/photo/2016/11/29/05/07/truck-1867726_1280.jpg" alt="Refrigerated truck for cold chain logistics" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            12 Available
+                        </div>
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-2 py-1 rounded text-xs font-medium">
+                            COLD CHAIN
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Refrigerated Vehicle</h3>
+                    <p class="text-text-secondary mb-4">Temperature-controlled transport for perishables, medicines, and cold chain logistics.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 2000kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Temperature Range</span>
+                            <span class="font-semibold">-18°C to +8°C</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹399/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-secondary">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.9 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-secondary w-full group-hover:bg-secondary-700">Book Now</button>
+                </div>
+
+                <!-- Specialized Vehicle -->
+                <div class="card group hover:shadow-accent cursor-pointer transition-all duration-300">
+                    <div class="relative overflow-hidden rounded-xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Specialized vehicle for fragile goods" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                            8 Available
+                        </div>
+                        <div class="absolute top-4 left-4 bg-purple-500 text-white px-2 py-1 rounded text-xs font-medium">
+                            FRAGILE
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-text-primary mb-3">Specialized Vehicle</h3>
+                    <p class="text-text-secondary mb-4">Custom solutions for fragile goods, electronics, artwork, and high-value items.</p>
+                    
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Load Capacity</span>
+                            <span class="font-semibold">Up to 800kg</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Special Features</span>
+                            <span class="font-semibold">Cushioned Interior</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-text-secondary">Starting Price</span>
+                            <span class="font-semibold text-primary">₹499/km</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center">
+                            <div class="w-2 h-2 bg-accent rounded-full animate-pulse mr-2"></div>
+                            <span class="text-sm text-accent">Available Now</span>
+                        </div>
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            5.0 Rating
+                        </div>
+                    </div>
+                    
+                    <button class="btn-outline border-accent text-accent hover:bg-accent w-full">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capacity Calculator -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Vehicle Capacity Calculator</h2>
+                <p class="text-xl text-text-secondary">
+                    Not sure which vehicle you need? Use our smart calculator to find the perfect match.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Calculator Form -->
+                    <div>
+                        <h3 class="text-xl font-bold text-text-primary mb-6">Package Details</h3>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <label class="form-label">Package Weight (kg)</label>
+                                <input type="number" class="form-input" placeholder="Enter weight in kg" id="weight-input" />
+                            </div>
+                            
+                            <div class="grid grid-cols-3 gap-4">
+                                <div>
+                                    <label class="form-label">Length (cm)</label>
+                                    <input type="number" class="form-input" placeholder="Length" id="length-input" />
+                                </div>
+                                <div>
+                                    <label class="form-label">Width (cm)</label>
+                                    <input type="number" class="form-input" placeholder="Width" id="width-input" />
+                                </div>
+                                <div>
+                                    <label class="form-label">Height (cm)</label>
+                                    <input type="number" class="form-input" placeholder="Height" id="height-input" />
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="form-label">Package Type</label>
+                                <select class="form-input" id="package-type">
+                                    <option>Regular Package</option>
+                                    <option>Fragile Items</option>
+                                    <option>Electronics</option>
+                                    <option>Perishable Goods</option>
+                                    <option>Documents</option>
+                                </select>
+                            </div>
+                            
+                            <button class="btn-primary w-full" onclick="calculateVehicle()">
+                                Calculate Best Vehicle
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Recommendation Result -->
+                    <div class="bg-surface rounded-xl p-6">
+                        <h3 class="text-xl font-bold text-text-primary mb-6">Recommended Vehicle</h3>
+                        
+                        <div id="recommendation-result" class="text-center py-8">
+                            <svg class="w-16 h-16 text-text-muted mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                            <p class="text-text-secondary">Enter your package details to get vehicle recommendation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Driver Profiles -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Meet Our Professional Drivers</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Experienced, verified, and highly-rated drivers committed to safe and timely deliveries.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Driver 1 -->
+                <div class="card text-center">
+                    <div class="relative mb-6">
+                        <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Professional driver Rajesh Kumar" class="w-20 h-20 rounded-full mx-auto object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Rajesh Kumar</h3>
+                    <p class="text-text-secondary text-sm mb-4">Small Truck Specialist</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center justify-center text-sm">
+                            <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.9 Rating (847 trips)
+                        </div>
+                        <div class="text-sm text-text-secondary">5 years experience</div>
+                    </div>
+                    
+                    <div class="flex items-center justify-center">
+                        <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                        <span class="text-sm text-secondary">Available Now</span>
+                    </div>
+                </div>
+
+                <!-- Driver 2 -->
+                <div class="card text-center">
+                    <div class="relative mb-6">
+                        <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Professional driver Priya Sharma" class="w-20 h-20 rounded-full mx-auto object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Priya Sharma</h3>
+                    <p class="text-text-secondary text-sm mb-4">Two Wheeler Expert</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center justify-center text-sm">
+                            <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.8 Rating (1,234 trips)
+                        </div>
+                        <div class="text-sm text-text-secondary">3 years experience</div>
+                    </div>
+                    
+                    <div class="flex items-center justify-center">
+                        <div class="w-2 h-2 bg-accent rounded-full animate-pulse mr-2"></div>
+                        <span class="text-sm text-accent">On Trip</span>
+                    </div>
+                </div>
+
+                <!-- Driver 3 -->
+                <div class="card text-center">
+                    <div class="relative mb-6">
+                        <img src="https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Professional driver Mohammed Ali" class="w-20 h-20 rounded-full mx-auto object-cover" onerror="this.src='https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Mohammed Ali</h3>
+                    <p class="text-text-secondary text-sm mb-4">Large Truck Driver</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center justify-center text-sm">
+                            <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            5.0 Rating (567 trips)
+                        </div>
+                        <div class="text-sm text-text-secondary">8 years experience</div>
+                    </div>
+                    
+                    <div class="flex items-center justify-center">
+                        <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                        <span class="text-sm text-secondary">Available Now</span>
+                    </div>
+                </div>
+
+                <!-- Driver 4 -->
+                <div class="card text-center">
+                    <div class="relative mb-6">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Professional driver Amit Singh" class="w-20 h-20 rounded-full mx-auto object-cover" onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-2">Amit Singh</h3>
+                    <p class="text-text-secondary text-sm mb-4">Cold Chain Specialist</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center justify-center text-sm">
+                            <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            4.9 Rating (423 trips)
+                        </div>
+                        <div class="text-sm text-text-secondary">6 years experience</div>
+                    </div>
+                    
+                    <div class="flex items-center justify-center">
+                        <div class="w-2 h-2 bg-secondary rounded-full animate-pulse mr-2"></div>
+                        <span class="text-sm text-secondary">Available Now</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-text-primary mb-6">Success Stories</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Real businesses, real results. See how our vehicle fleet has solved unique logistics challenges.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Success Story 1 -->
+                <div class="card">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Business owner testimonial" class="w-16 h-16 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary">Emergency Medical Supplies</h3>
+                            <p class="text-text-secondary text-sm">MedCare Pharmacy</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">
+                        "When we needed to deliver critical medicines across the city in under 2 hours, LogiFlow's two-wheeler fleet made it possible. The real-time tracking gave our customers peace of mind."
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            Two Wheeler Solution
+                        </div>
+                        <span class="text-sm text-secondary font-medium">45 min delivery</span>
+                    </div>
+                </div>
+
+                <!-- Success Story 2 -->
+                <div class="card">
+                    <div class="flex items-start space-x-4 mb-6">
+                        <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Business owner testimonial" class="w-16 h-16 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary">Furniture Store Expansion</h3>
+                            <p class="text-text-secondary text-sm">HomeStyle Furniture</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">
+                        "LogiFlow's large truck fleet enabled us to expand our delivery radius by 300%. The professional drivers handle our premium furniture with exceptional care."
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center text-sm text-text-secondary">
+                            <svg class="w-4 h-4 mr-1 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            Large Truck Solution
+                        </div>
+                        <span class="text-sm text-primary font-medium">300% growth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Ready to Find Your Perfect Vehicle?
+            </h2>
+            <p class="text-xl text-white/90 mb-12 max-w-2xl mx-auto">
+                Join thousands of businesses who trust LogiFlow's diverse fleet for their logistics needs. Book your vehicle today.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="booking_interface.html" class="bg-white text-primary px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors shadow-modal">
+                    Book Vehicle Now
+                </a>
+                <a href="subscription_center.html" class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-primary transition-colors">
+                    View Pricing Plans
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 32L32 8M8 8L32 32M20 4V36M4 20H36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        <span class="ml-3 text-2xl font-bold">LogiFlow</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Revolutionizing intracity logistics through intelligent matching of customers, transporters, and delivery agents with real-time tracking and dynamic pricing.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="multi_role_landing_page.html" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="vehicle_marketplace.html" class="text-gray-300 hover:text-white transition-colors">Vehicles</a></li>
+                        <li><a href="subscription_center.html" class="text-gray-300 hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="real_time_tracking_hub.html" class="text-gray-300 hover:text-white transition-colors">Track Order</a></li>
+                        <li><a href="dashboard_portal.html" class="text-gray-300 hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Support</h3>
+                    <ul class="space-y-3">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Safety</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-300 text-sm">
+                    © 2025 LogiFlow. All Rights Reserved.
+                </p>
+                <div class="flex items-center space-x-6 mt-4 md:mt-0">
+                    <span class="text-gray-300 text-sm">Made in India 🇮🇳</span>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
+                        <span class="text-gray-300 text-sm">System Status: All Good</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 hidden">
+        <div class="fixed inset-0 bg-black/50 backdrop-blur-sm"></div>
+        <div class="fixed top-0 right-0 h-full w-80 bg-white shadow-modal transform translate-x-full transition-transform duration-300">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <span class="text-2xl font-bold text-gradient">LogiFlow</span>
+                    <button class="p-2 rounded-lg hover:bg-surface transition-colors">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <nav class="space-y-4">
+                    <a href="multi_role_landing_page.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="vehicle_marketplace.html" class="block text-lg font-semibold text-primary">Vehicles</a>
+                    <a href="subscription_center.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Pricing</a>
+                    <a href="real_time_tracking_hub.html" class="block text-lg text-text-secondary hover:text-primary transition-colors">Track</a>
+                    <a href="dashboard_portal.html" class="block btn-primary text-center mt-8">Get Started</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calculateVehicle() {
+            const weight = parseFloat(document.getElementById('weight-input').value) || 0;
+            const length = parseFloat(document.getElementById('length-input').value) || 0;
+            const width = parseFloat(document.getElementById('width-input').value) || 0;
+            const height = parseFloat(document.getElementById('height-input').value) || 0;
+            const packageType = document.getElementById('package-type').value;
+            
+            const resultDiv = document.getElementById('recommendation-result');
+            
+            if (weight === 0) {
+                resultDiv.innerHTML = `
+                    <svg class="w-16 h-16 text-text-muted mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.268 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                    </svg>
+                    <p class="text-text-secondary">Please enter package weight to get recommendation</p>
+                `;
+                return;
+            }
+            
+            let recommendedVehicle = '';
+            let vehicleImage = '';
+            let estimatedPrice = '';
+            let vehicleColor = '';
+            
+            if (packageType === 'Perishable Goods') {
+                recommendedVehicle = 'Refrigerated Vehicle';
+                vehicleImage = 'https://images.pixabay.com/photo/2016/11/29/05/07/truck-1867726_1280.jpg';
+                estimatedPrice = '₹399/km';
+                vehicleColor = 'secondary';
+            } else if (packageType === 'Fragile Items' || packageType === 'Electronics') {
+                recommendedVehicle = 'Specialized Vehicle';
+                vehicleImage = 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3';
+                estimatedPrice = '₹499/km';
+                vehicleColor = 'accent';
+            } else if (weight <= 20) {
+                recommendedVehicle = 'Two Wheeler';
+                vehicleImage = 'https://images.pexels.com/photos/2116475/pexels-photo-2116475.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';
+                estimatedPrice = '₹49/km';
+                vehicleColor = 'primary';
+            } else if (weight <= 200) {
+                recommendedVehicle = 'Three Wheeler';
+                vehicleImage = 'https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';
+                estimatedPrice = '₹89/km';
+                vehicleColor = 'secondary';
+            } else if (weight <= 1000) {
+                recommendedVehicle = 'Small Truck';
+                vehicleImage = 'https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';
+                estimatedPrice = '₹149/km';
+                vehicleColor = 'accent';
+            } else {
+                recommendedVehicle = 'Large Truck';
+                vehicleImage = 'https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';
+                estimatedPrice = '₹299/km';
+                vehicleColor = 'primary';
+            }
+            
+            resultDiv.innerHTML = `
+                <div class="text-center">
+                    <img src="${vehicleImage}" alt="${recommendedVehicle}" class="w-24 h-16 object-cover rounded-lg mx-auto mb-4">
+                    <h4 class="text-lg font-bold text-text-primary mb-2">${recommendedVehicle}</h4>
+                    <p class="text-${vehicleColor} font-semibold mb-4">${estimatedPrice}</p>
+                    <div class="space-y-2 text-sm text-text-secondary mb-4">
+                        <div>Perfect for ${weight}kg package</div>
+                        <div>Estimated delivery time: 2-4 hours</div>
+                    </div>
+                    <button class="btn-${vehicleColor} w-full">Book This Vehicle</button>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
